@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Visioned Cleaning | House Cleaning Minneapolis & St Paul</title>
+<title>Visioned Cleaning | Residential & Commercial Cleaning Minneapolis & Twin Cities</title>
 <meta name="google-site-verification" content="HMXDfiVdYR47g68FaXe_jtYpi7bxdFO3gN6DExGhuNw" />
-  <meta name="description" content="Professional residential cleaning services in Minneapolis, St. Paul & surrounding areas. Book standard, deep, or move-out cleaning with Visioned Cleaning today.">
+  <meta name="description" content="Professional residential and commercial cleaning services in Minneapolis, St. Paul & surrounding Twin Cities communities. Request a cleaning quote from Visioned Cleaning.">
 
-<meta name="keywords" content="cleaning service Minneapolis, house cleaning St Paul, deep cleaning, move out cleaning, Visioned Cleaning">
+<meta name="keywords" content="cleaning service Minneapolis, commercial cleaning Minneapolis, house cleaning St Paul, deep cleaning, move out cleaning, office cleaning, Visioned Cleaning">
 
 <meta name="author" content="Visioned Cleaning">
 
@@ -85,7 +85,7 @@ h1 em{font-style:normal;color:var(--green)}
 .btn-outline{border:2px solid var(--green);color:var(--green);padding:13px 28px;border-radius:30px;font-weight:600;font-size:15px;text-decoration:none;transition:all .2s;display:inline-block;background:transparent;cursor:pointer;font-family:"DM Sans",sans-serif}
 .btn-outline:hover{background:var(--green);color:#fff;transform:translateY(-2px)}
 /* TRUST */
-.trust-row{padding:22px 5vw;background:var(--white)}
+/* TRUST (bar removed from markup; rules kept minimal in case reused elsewhere) */
 .trust-inner{max-width:1200px;margin:0 auto;width:100%;display:flex;gap:28px;flex-wrap:wrap;align-items:center}
 .trust-item{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:500;color:var(--blue-dark)}
 .trust-icon{width:32px;height:32px;background:var(--light-gray);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px}
@@ -195,9 +195,264 @@ footer{background:var(--blue-dark);color:rgba(255,255,255,.75);padding:48px 5vw 
   .footer-bottom{flex-direction:column;text-align:center;gap:6px}
   .form-row{grid-template-columns:1fr}
 }
+
+/* RESIDENTIAL / COMMERCIAL SPLIT */
+.service-type-nav{
+  display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 auto 28px;
+}
+.service-type-btn{
+  border:2px solid var(--light-gray);background:#fff;color:var(--blue-dark);
+  padding:12px 24px;border-radius:30px;font-family:"DM Sans",sans-serif;
+  font-size:14px;font-weight:700;cursor:pointer;text-decoration:none;
+  transition:all .2s;display:inline-block;
+}
+.service-type-btn:hover,.service-type-btn.active{
+  background:var(--blue);border-color:var(--blue);color:#fff;transform:translateY(-1px);
+}
+.service-type-btn.commercial:hover,.service-type-btn.commercial.active{
+  background:var(--green);border-color:var(--green);
+}
+.split-hero{
+  background:linear-gradient(140deg,#eef4fc 0%,#f2faee 100%);
+  border-top:1px solid var(--light-gray);border-bottom:1px solid var(--light-gray);
+}
+.business-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:18px;
+}
+.business-card{
+  background:#fff;border:1px solid var(--light-gray);border-radius:18px;
+  padding:24px 20px;box-shadow:var(--shadow);transition:.25s;
+}
+.business-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.business-icon{font-size:30px;margin-bottom:12px}
+.business-card h3{font-size:17px;color:var(--blue-dark);margin-bottom:7px}
+.business-card p{font-size:13px;color:var(--gray);line-height:1.65}
+.process-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:20px;
+}
+.process-card{
+  background:#fff;border-radius:18px;padding:26px 22px;box-shadow:var(--shadow);
+  border:1px solid var(--light-gray);
+}
+.process-num{
+  font-family:"Playfair Display",serif;font-size:30px;font-weight:700;
+  color:var(--green);margin-bottom:10px;
+}
+.process-card h3{font-size:16px;color:var(--blue-dark);margin-bottom:7px}
+.process-card p{font-size:13px;color:var(--gray);line-height:1.6}
+.commercial-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px;
+}
+.commercial-stat{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.15);
+  border-radius:15px;padding:18px;text-align:center;color:#fff;
+}
+.commercial-stat strong{display:block;font-family:"Playfair Display",serif;font-size:25px}
+.commercial-stat span{font-size:11px;text-transform:uppercase;letter-spacing:.6px;opacity:.82}
+.commercial-why-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.commercial-why{
+  background:#fff;border-radius:18px;padding:26px;box-shadow:var(--shadow);
+  border:1px solid var(--light-gray);
+}
+.commercial-why h3{font-size:17px;color:var(--blue-dark);margin:10px 0 7px}
+.commercial-why p{font-size:14px;color:var(--gray);line-height:1.65}
+.quote-choice-note{
+  background:#f0f4fb;border-left:4px solid var(--blue);padding:14px 16px;
+  border-radius:10px;font-size:13px;color:var(--gray);line-height:1.55;margin-bottom:18px;
+}
+.commercial-form-note{
+  font-size:12px;color:var(--gray);line-height:1.55;margin-top:10px;
+}
+@media(max-width:900px){
+  .business-grid,.process-grid{grid-template-columns:repeat(2,1fr)}
+  .commercial-stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:640px){
+  .service-type-nav{margin-bottom:20px}
+  .service-type-btn{width:100%;max-width:320px;text-align:center}
+  .business-grid,.process-grid,.commercial-why-grid{grid-template-columns:1fr}
+  .commercial-stats{grid-template-columns:1fr 1fr}
+}
+
+/* HERO LIFE: floating accents */
+.hero{position:relative}
+.hero-blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.5;pointer-events:none;z-index:0}
+.hero-blob-1{width:220px;height:220px;background:radial-gradient(circle,#cfe4fb,transparent 70%);top:10%;left:4%;animation:float1 9s ease-in-out infinite}
+.hero-blob-2{width:180px;height:180px;background:radial-gradient(circle,#d7f5c4,transparent 70%);bottom:6%;right:6%;animation:float2 11s ease-in-out infinite}
+.hero-blob-3{width:120px;height:120px;background:radial-gradient(circle,#cfe4fb,transparent 70%);top:55%;right:14%;animation:float1 7s ease-in-out infinite reverse}
+.hero-inner{position:relative;z-index:1}
+@keyframes float1{0%,100%{transform:translateY(0) translateX(0)}50%{transform:translateY(-18px) translateX(10px)}}
+@keyframes float2{0%,100%{transform:translateY(0) translateX(0)}50%{transform:translateY(16px) translateX(-12px)}}
+@media(prefers-reduced-motion:reduce){.hero-blob{animation:none}}
+
+/* SCROLL REVEAL */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease, transform .6s ease}
+.reveal.in-view{opacity:1;transform:translateY(0)}
+
+/* Subtle life on interactive elements already using transform; add gentle pulse to primary CTA in hero */
+.hero-btns .btn-primary{animation:pulseGlow 2.8s ease-in-out infinite}
+@keyframes pulseGlow{0%,100%{box-shadow:0 0 0 0 rgba(26,79,160,.25)}50%{box-shadow:0 0 0 10px rgba(26,79,160,0)}}
+@media(prefers-reduced-motion:reduce){.hero-btns .btn-primary{animation:none}}
+
+/* HERO CONTACT ROW */
+.hero-contact-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.hero-contact-row .btn-outline{background:#fff}
+@media(max-width:640px){
+  .hero-contact-row{flex-direction:column;align-items:center;gap:10px}
+  .hero-contact-row .btn-outline{width:100%;max-width:320px;text-align:center}
+}
+
 </style>
+
+<style>
+/* TRUE RESIDENTIAL / COMMERCIAL PAGE SWITCHER */
+.service-page{display:none!important}
+.service-page.active-page{display:block!important}
+#home.service-home{min-height:72vh;display:flex;align-items:center}
+.service-home .hero-inner{max-width:900px}
+.service-choice-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:34px auto 0;max-width:800px}
+.service-choice{
+  display:block;text-decoration:none;border:1px solid var(--light-gray);border-radius:24px;
+  padding:34px 28px;background:#fff;box-shadow:var(--shadow);text-align:left;
+  transition:.25s;cursor:pointer
+}
+.service-choice:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.service-choice.residential{border-top:5px solid var(--blue)}
+.service-choice.commercial{border-top:5px solid var(--green)}
+.service-choice .choice-icon{font-size:40px;margin-bottom:12px}
+.service-choice h2{margin:0 0 8px;color:var(--blue-dark);font-size:25px}
+.service-choice p{color:var(--gray);font-size:14px;line-height:1.65;margin:0 0 20px}
+.choice-link{font-weight:800;color:var(--blue);font-size:14px}
+.commercial .choice-link{color:var(--green)}
+.service-topbar{
+  background:var(--blue-dark);padding:10px 20px;display:flex;justify-content:center;
+  gap:10px;position:sticky;top:72px;z-index:50
+}
+.service-topbar button{
+  border:0;background:rgba(255,255,255,.1);color:#fff;padding:9px 20px;border-radius:20px;
+  font-weight:800;cursor:pointer;font-size:13px
+}
+.service-topbar button.active{background:#fff;color:var(--blue-dark)}
+.service-topbar button.active.commercial-tab{color:var(--green)}
+.page-back{
+  display:inline-flex;align-items:center;gap:7px;text-decoration:none;font-weight:700;
+  color:var(--blue);font-size:13px;margin-bottom:20px;cursor:pointer
+}
+.service-page .section:first-child{padding-top:42px}
+@media(max-width:700px){
+  #home.service-home{min-height:auto;padding:70px 0}
+  .service-choice-grid{grid-template-columns:1fr}
+  .service-topbar{top:64px}
+}
+</style>
+
 </head>
 <body>
+
+<!-- RESIDENTIAL QUOTE MODAL -->
+<div class="modal-overlay" id="residentialQuoteModal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('residentialQuoteModal')">&#x2715;</button>
+    <div class="svc-modal-icon">&#127969;</div>
+    <h3 class="modal-title">Get Your Residential Quote</h3>
+    <p style="color:var(--gray);font-size:14px;line-height:1.6;margin-top:-10px;margin-bottom:18px">
+      Tell us about your home and the cleaning you need. We'll review the details and follow up with your quote.
+    </p>
+    <div class="quote-choice-note">Residential services include Standard, Deep, Move In / Move Out, and Recurring Cleaning.</div>
+    <form action="https://formspree.io/f/xojpobjz" method="POST">
+      <input type="hidden" name="Lead Type" value="Residential Quote">
+      <div class="form-row form-row-wrap">
+        <input type="text" name="First Name" placeholder="First Name" required>
+        <input type="text" name="Last Name" placeholder="Last Name" required>
+      </div>
+      <input type="email" name="Email" placeholder="Email" required>
+      <input type="tel" name="Phone" placeholder="Phone" required>
+      <input type="text" name="Address" placeholder="Home Address" required>
+      <div class="form-row form-row-wrap">
+        <select name="Service" required>
+          <option value="">Select a residential service...</option>
+          <option>Standard Cleaning</option>
+          <option>Deep Cleaning</option>
+          <option>Move In / Move Out</option>
+          <option>Recurring Cleaning</option>
+        </select>
+        <select name="Bedrooms" required>
+          <option value="">Bedrooms...</option>
+          <option>Studio / 1 Bed</option><option>2 Bedrooms</option>
+          <option>3 Bedrooms</option><option>4 Bedrooms</option><option>5+ Bedrooms</option>
+        </select>
+      </div>
+      <div class="form-row form-row-wrap">
+        <select name="Bathrooms" required>
+          <option value="">Bathrooms...</option>
+          <option>1 Bathroom</option><option>2 Bathrooms</option>
+          <option>3 Bathrooms</option><option>4+ Bathrooms</option>
+        </select>
+        <select name="Frequency">
+          <option value="">Frequency...</option>
+          <option>One-Time</option><option>Weekly</option>
+          <option>Every 2 Weeks</option><option>Monthly</option>
+        </select>
+      </div>
+      <textarea name="Notes" placeholder="Tell us about the home, special requests, pets, areas of focus, etc."></textarea>
+      <button type="submit" class="form-submit submit-blue">Request My Residential Quote</button>
+    </form>
+  </div>
+</div>
+
+<!-- COMMERCIAL QUOTE MODAL -->
+<div class="modal-overlay" id="commercialQuoteModal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('commercialQuoteModal')">&#x2715;</button>
+    <div class="svc-modal-icon">&#127970;</div>
+    <h3 class="modal-title">Request Your Commercial Quote</h3>
+    <p style="color:var(--gray);font-size:14px;line-height:1.6;margin-top:-10px;margin-bottom:18px">
+      Commercial pricing is customized around your space, cleaning scope, frequency, and schedule.
+    </p>
+    <div class="quote-choice-note">No obligation or pressure. We can provide a free on-site walkthrough when helpful.</div>
+    <form action="https://formspree.io/f/xojpobjz" method="POST">
+      <input type="hidden" name="Lead Type" value="Commercial Quote">
+      <div class="form-row form-row-wrap">
+        <input type="text" name="Business Name" placeholder="Business Name" required>
+        <input type="text" name="Contact Name" placeholder="Your Name" required>
+      </div>
+      <div class="form-row form-row-wrap">
+        <input type="tel" name="Phone" placeholder="Phone Number" required>
+        <input type="email" name="Email" placeholder="Email" required>
+      </div>
+      <input type="text" name="Business Address" placeholder="Business Address" required>
+      <select name="Business Type" required>
+        <option value="">Type of business...</option>
+        <option>Office</option><option>Medical / Clinic</option><option>Retail / Storefront</option>
+        <option>Gym / Fitness Studio</option><option>Restaurant / Food Service</option>
+        <option>Apartment / Property Common Areas</option><option>Salon / Spa</option>
+        <option>Church / Community Space</option><option>Other</option>
+      </select>
+      <div class="form-row form-row-wrap">
+        <input type="text" name="Approximate Square Footage" placeholder="Approx. Square Footage" required>
+        <select name="Space Condition" required>
+          <option value="">Space condition...</option>
+          <option>Fully furnished / currently in use</option>
+          <option>Partially furnished</option>
+          <option>Empty (new construction or move-out)</option>
+          <option>Not sure yet</option>
+        </select>
+      </div>
+      <select name="Desired Cleaning Frequency" required>
+        <option value="">Desired cleaning frequency...</option>
+        <option>Nightly</option><option>A few times per week</option><option>Weekly</option>
+        <option>Every 2 weeks</option><option>Monthly</option>
+        <option>One-time / Move-in-ready clean</option><option>Not sure yet</option>
+      </select>
+      <select name="Preferred Cleaning Time">
+        <option value="">Preferred cleaning time...</option>
+        <option>Early Morning</option><option>Daytime</option><option>Evening</option><option>Overnight</option>
+      </select>
+      <textarea name="Anything Else" placeholder="Anything else we should know?"></textarea>
+      <button type="submit" class="form-submit submit-green">Request My Commercial Quote</button>
+    </form>
+  </div>
+</div>
 
 <!-- BOOKING MODAL -->
 <div class="modal-overlay" id="bookingModal">
@@ -205,6 +460,7 @@ footer{background:var(--blue-dark);color:rgba(255,255,255,.75);padding:48px 5vw 
     <button class="modal-close" onclick="closeModal('bookingModal')">&#x2715;</button>
     <h3 class="modal-title">Book a Cleaning</h3>
     <form action="https://formspree.io/f/xojpobjz" method="POST">
+      <input type="hidden" name="Lead Type" value="Residential Booking">
       <div class="form-row form-row-wrap">
         <input type="text" name="First Name" placeholder="First Name" required>
         <input type="text" name="Last Name" placeholder="Last Name" required>
@@ -220,7 +476,7 @@ footer{background:var(--blue-dark);color:rgba(255,255,255,.75);padding:48px 5vw 
         <option>Recurring Cleaning</option>
       </select>
       <div class="form-row form-row-wrap">
-        <input type="date" name="Date">
+        <input type="date" name="Date" id="bookDateModal">
         <select name="Time">
           <option value="">Preferred Time...</option>
           <option>8:00 AM to 10:00 AM</option>
@@ -236,48 +492,6 @@ footer{background:var(--blue-dark);color:rgba(255,255,255,.75);padding:48px 5vw 
   </div>
 </div>
 
-<!-- QUOTE MODAL -->
-<div class="modal-overlay" id="quoteModal">
-  <div class="modal-box">
-    <button class="modal-close" onclick="closeModal('quoteModal')">&#x2715;</button>
-    <h3 class="modal-title">Get a Free Quote</h3>
-    <form action="https://formspree.io/f/xojpobjz" method="POST">
-      <div class="form-row form-row-wrap">
-        <input type="text" name="First Name" placeholder="First Name" required>
-        <input type="text" name="Last Name" placeholder="Last Name" required>
-      </div>
-      <input type="email" name="Email" placeholder="Email" required>
-      <input type="tel" name="Phone" placeholder="Phone">
-      <select name="Service">
-        <option value="">Select a service...</option>
-        <option>Standard Cleaning</option>
-        <option>Deep Cleaning</option>
-        <option>Move In / Move Out</option>
-        <option>Recurring Cleaning</option>
-      </select>
-      <div class="form-row form-row-wrap">
-        <select name="Bedrooms">
-          <option value="">Bedrooms...</option>
-          <option>Studio / 1 Bed</option>
-          <option>2 Bedrooms</option>
-          <option>3 Bedrooms</option>
-          <option>4 Bedrooms</option>
-          <option>5+ Bedrooms</option>
-        </select>
-        <select name="Bathrooms">
-          <option value="">Bathrooms...</option>
-          <option>1 Bathroom</option>
-          <option>2 Bathrooms</option>
-          <option>3 Bathrooms</option>
-          <option>4+ Bathrooms</option>
-        </select>
-      </div>
-      <textarea name="Notes" placeholder="Details, special requests, or areas of focus..."></textarea>
-      <button type="submit" class="form-submit submit-green">Request My Free Quote</button>
-    </form>
-  </div>
-</div>
-
 <!-- SERVICE DETAIL MODAL -->
 <div class="modal-overlay" id="svcModal">
   <div class="modal-box">
@@ -288,7 +502,7 @@ footer{background:var(--blue-dark);color:rgba(255,255,255,.75);padding:48px 5vw 
     <ul class="svc-modal-list" id="svcModalList"></ul>
     <div class="svc-modal-cta">
       <button class="btn-primary" onclick="closeModal('svcModal');openModal('bookingModal')">Book This Service</button>
-      <button class="btn-outline" onclick="closeModal('svcModal');openModal('quoteModal')">Get a Free Quote</button>
+      <button class="btn-outline" onclick="closeModal('svcModal');openModal('residentialQuoteModal')">Get a Free Quote</button>
     </div>
   </div>
 </div>
@@ -296,341 +510,136 @@ footer{background:var(--blue-dark);color:rgba(255,255,255,.75);padding:48px 5vw 
 <!-- NAV -->
 <nav id="mainNav">
   <div class="nav-inner">
-    <a href="#home" class="nav-logo">Visioned <span>Cleaning</span></a>
+    <a href="#home" class="nav-logo" onclick="showServicePage('home');return false;">Visioned <span>Cleaning</span></a>
     <ul class="nav-links">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#services">Services</a></li>
+      <li><a href="#home" onclick="showServicePage('home');return false;">Home</a></li>
+      <li><a href="#residential-page" onclick="showServicePage('residential-page');return false;">Residential</a></li>
+      <li><a href="#commercial-page" onclick="showServicePage('commercial-page');return false;">Commercial</a></li>
       <li><a href="#why-us">Why Us</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <button class="nav-cta" onclick="openModal('bookingModal')">Book a Cleaning</button>
+    <button class="nav-cta" onclick="openModal('residentialQuoteModal')">Get a Quote</button>
     <div class="hamburger" onclick="toggleMenu()" id="ham"><span></span><span></span><span></span></div>
   </div>
 </nav>
 <div class="mobile-menu" id="mobMenu">
-  <a href="#home" onclick="closeMenu()">Home</a>
-  <a href="#services" onclick="closeMenu()">Services</a>
+  <a href="#home" onclick="closeMenu();showServicePage('home');return false;">Home</a>
+  <a href="#residential-page" onclick="closeMenu();showServicePage('residential-page');return false;">Residential</a>
+  <a href="#commercial-page" onclick="closeMenu();showServicePage('commercial-page');return false;">Commercial</a>
   <a href="#why-us" onclick="closeMenu()">Why Us</a>
   <a href="#contact" onclick="closeMenu()">Contact</a>
-  <button class="mob-cta" onclick="closeMenu();openModal('bookingModal')">Book a Cleaning</button>
+  <button class="mob-cta" onclick="closeMenu();openModal('residentialQuoteModal')">Residential Quote</button>
+  <button class="mob-cta" style="background:var(--blue)" onclick="closeMenu();openModal('commercialQuoteModal')">Commercial Quote</button>
 </div>
 
-<!-- HERO -->
-<section class="hero" id="home">
+<!-- HOME / CHOOSER -->
+<section class="hero service-home" id="home">
+  <div class="hero-blob hero-blob-1"></div>
+  <div class="hero-blob hero-blob-2"></div>
+  <div class="hero-blob hero-blob-3"></div>
   <div class="hero-inner">
-    <div class="hero-badge"><span></span> Serving Minneapolis &amp; Twin Cities</div>
+    <div class="hero-badge"><span></span> Minneapolis &amp; Twin Cities</div>
     <h1>Your Vision,<br><em>Our Cleaning.</em></h1>
-    <p class="hero-sub">Professional house cleaning services built around your schedule, your home, and your standards. Trusted across the Minneapolis metro.</p>
-    <div class="hero-btns">
-      <button class="btn-primary" onclick="openModal('bookingModal')">Book a Cleaning</button>
-      <button class="btn-outline" onclick="openModal('quoteModal')">Get a Free Quote</button>
+    <p class="hero-sub">Choose the cleaning service you're looking for. We'll show you everything you need: services, pricing details, and a fast way to get your quote.</p>
+
+    <div class="service-choice-grid">
+      <a href="#residential-page" class="service-choice residential" onclick="showServicePage('residential-page');return false;">
+        <div class="choice-icon">&#127969;</div>
+        <h2>Residential Cleaning</h2>
+        <p>House cleaning for busy homeowners, apartments, move-ins, move-outs, deep cleans, and recurring service.</p>
+        <span class="choice-link">View Residential Services &rarr;</span>
+      </a>
+      <a href="#commercial-page" class="service-choice commercial" onclick="showServicePage('commercial-page');return false;">
+        <div class="choice-icon">&#127970;</div>
+        <h2>Commercial Cleaning</h2>
+        <p>Professional cleaning for offices, clinics, retail, gyms, restaurants, apartments, salons, and community spaces.</p>
+        <span class="choice-link">View Commercial Services &rarr;</span>
+      </a>
+    </div>
+
+    <div class="hero-contact-row">
+      <a href="#contact" class="btn-outline">&#9993; Contact Us</a>
+      <a href="tel:6124441579" class="btn-outline">&#128222; (612) 444-1579</a>
     </div>
   </div>
 </section>
-
-<!-- TRUST BAR -->
-<div class="trust-row">
-  <div class="trust-inner">
-    <div class="trust-item"><div class="trust-icon">&#10003;</div> Fully Insured</div>
-    <div class="trust-item"><div class="trust-icon">&#127968;</div> Residential Experts</div>
-    <div class="trust-item"><div class="trust-icon">&#128197;</div> Flexible Scheduling</div>
-    <div class="trust-item"><div class="trust-icon">&#11088;</div> Satisfaction Guaranteed</div>
-    <div class="trust-item"><div class="trust-icon">&#128274;</div> Background-Checked Staff</div>
-  </div>
+<div class="service-topbar" id="serviceTopbar" style="display:none">
+  <button id="resTab" onclick="showServicePage('residential-page')">Residential</button>
+  <button id="comTab" class="commercial-tab" onclick="showServicePage('commercial-page')">Commercial</button>
 </div>
 
-<!-- SERVICES -->
-<section class="section" id="services">
-  <div class="section-inner">
-    <div class="section-header">
-      <div class="section-label">What We Offer</div>
-      <h2 class="section-title">Cleaning Services Tailored to You</h2>
-      <p class="section-sub">From weekly upkeep to deep cleans and move-outs, we cover every corner with care. Click any service to see what is included.</p>
-    </div>
-    <div class="services-grid">
-      <div class="service-card" onclick="showService('standard')">
-        <div class="svc-icon">&#127969;</div>
-        <div class="svc-title">Standard Cleaning</div>
-        <p class="svc-desc">Our most popular service, keeping your home consistently clean and fresh on a schedule that works for you.</p>
-        <span class="svc-learn">See what is included &rarr;</span>
-      </div>
-      <div class="service-card" onclick="showService('deep')">
-        <div class="svc-icon">&#10024;</div>
-        <div class="svc-title">Deep Cleaning</div>
-        <p class="svc-desc">A thorough top-to-bottom clean, perfect for first-time visits, seasonal resets, or after a renovation.</p>
-        <span class="svc-learn">See what is included &rarr;</span>
-      </div>
-      <div class="service-card" onclick="showService('moveinout')">
-        <div class="svc-icon">&#128230;</div>
-        <div class="svc-title">Move In / Move Out</div>
-        <p class="svc-desc">Leave your old place spotless or arrive to a fresh start. Detailed cleaning from top to bottom.</p>
-        <span class="svc-learn">See what is included &rarr;</span>
-      </div>
-      <div class="service-card" onclick="showService('recurring')">
-        <div class="svc-icon">&#128260;</div>
-        <div class="svc-title">Recurring Cleaning</div>
-        <p class="svc-desc">Set it and forget it, we will keep your home sparkling on a weekly, bi-weekly, or monthly schedule.</p>
-        <span class="svc-learn">See what is included &rarr;</span>
-      </div>
-    </div>
-    <div class="quote-banner">
-      <h3>Not Sure Which Service Is Right for You?</h3>
-      <p>Tell us about your home and we will put together a custom quote, no obligation, no pressure.</p>
-      <div class="quote-banner-btns">
-        <button class="btn-white" onclick="openModal('quoteModal')">Get a Free Quote</button>
-        <button class="btn-white-outline" onclick="openModal('bookingModal')">Book a Cleaning</button>
-      </div>
-    </div>
+<!-- ===================== RESIDENTIAL PAGE ===================== -->
+<div class="service-page" id="residential-page">
+  <div class="section-inner" style="padding-top:0">
+    <a href="#home" class="page-back" onclick="showServicePage('home');return false;">&larr; Back to Residential / Commercial</a>
   </div>
-</section>
 
-<!-- WHY US -->
-<section class="section section-alt" id="why-us">
-  <div class="section-inner">
-    <div class="why-grid">
-      <div class="why-card">
-        <div class="section-label">By The Numbers</div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:24px;color:var(--blue-dark);margin-bottom:8px">Built on Trust &amp; Results</h3>
-        <p style="font-size:14px;color:var(--gray);line-height:1.65">Minneapolis homeowners choose Visioned Cleaning for our reliability, attention to detail, and genuine care for every home we enter.</p>
-        <div class="why-stats">
-          <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Satisfaction Guaranteed</div></div>
-          <div class="stat"><div class="stat-num">5&#9733;</div><div class="stat-label">Service Standard</div></div>
-          <div class="stat"><div class="stat-num">MN</div><div class="stat-label">Licensed &amp; Insured</div></div>
-          <div class="stat"><div class="stat-num">24hr</div><div class="stat-label">Response Time</div></div>
+  <section class="section" id="residential">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-label">Residential Cleaning</div>
+        <h2 class="section-title">A cleaner home, without the hassle.</h2>
+        <p class="section-sub">From routine upkeep to detailed deep cleans and move-outs, Visioned Cleaning gives Minneapolis-area homeowners a dependable clean that fits their schedule.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal" onclick="showService('standard')">
+          <div class="svc-icon">&#127969;</div>
+          <div class="svc-title">Standard Cleaning</div>
+          <p class="svc-desc">Routine cleaning that keeps your home fresh, presentable, and comfortable. Ideal for maintaining a home that is already in good condition.</p>
+          <span class="svc-learn">See service details &rarr;</span>
+        </div>
+        <div class="service-card reveal" onclick="showService('deep')">
+          <div class="svc-icon">&#10024;</div>
+          <div class="svc-title">Deep Cleaning</div>
+          <p class="svc-desc">A more detailed top-to-bottom reset for first-time service, seasonal cleaning, or homes that need extra attention.</p>
+          <span class="svc-learn">See service details &rarr;</span>
+        </div>
+        <div class="service-card reveal" onclick="showService('moveinout')">
+          <div class="svc-icon">&#128230;</div>
+          <div class="svc-title">Move In / Move Out</div>
+          <p class="svc-desc">Detailed cleaning for move-outs, move-ins, rentals, and transitions so the space is ready for the next chapter.</p>
+          <span class="svc-learn">See service details &rarr;</span>
+        </div>
+        <div class="service-card reveal" onclick="showService('recurring')">
+          <div class="svc-icon">&#128260;</div>
+          <div class="svc-title">Recurring Cleaning</div>
+          <p class="svc-desc">Weekly, bi-weekly, or monthly cleaning with a consistent checklist and a dependable schedule.</p>
+          <span class="svc-learn">See service details &rarr;</span>
         </div>
       </div>
-      <div>
-        <div class="section-label">Why Choose Us</div>
-        <h2 class="section-title">We Clean Like It Is Our Own Home</h2>
-        <p class="section-sub" style="margin-bottom:36px">At Visioned Cleaning, we do not just clean spaces, we protect them. Every visit is thorough, respectful, and built around what matters most to you.</p>
-        <div class="why-points">
-          <div class="why-point">
-            <div class="why-point-icon">&#128737;</div>
-            <div class="why-point-text">
-              <h4>Fully Insured &amp; Background-Checked</h4>
-              <p>Every cleaner is thoroughly vetted. You can trust who we send into your home, your safety and peace of mind are non-negotiable.</p>
-            </div>
-          </div>
-          <div class="why-point">
-            <div class="why-point-icon">&#128203;</div>
-            <div class="why-point-text">
-              <h4>Detailed &amp; Consistent Every Visit</h4>
-              <p>We follow a thorough cleaning checklist every time, nothing gets missed, and every home gets the same high standard of care.</p>
-            </div>
-          </div>
-          <div class="why-point">
-            <div class="why-point-icon">&#128241;</div>
-            <div class="why-point-text">
-              <h4>Easy Booking &amp; Fast Communication</h4>
-              <p>Book online, call, or text us at <a href="tel:6124441579" style="color:var(--blue);font-weight:600">(612) 444-1579</a>. We respond quickly and keep you in the loop.</p>
-            </div>
-          </div>
-          <div class="why-point">
-            <div class="why-point-icon">&#127942;</div>
-            <div class="why-point-text">
-              <h4>Satisfaction Guaranteed</h4>
-              <p>Not happy with any area we cleaned? Let us know within 24 hours and we will come back and make it right, no questions asked.</p>
-            </div>
-          </div>
+
+      <div class="quote-banner reveal">
+        <h3>Ready for a cleaner home?</h3>
+        <p>Tell us about your home and we'll put together a residential quote with no obligation.</p>
+        <div class="quote-banner-btns">
+          <button class="btn-white" onclick="openModal('residentialQuoteModal')">Get My Residential Quote</button>
+          <a class="btn-white-outline" href="#commercial-page" onclick="showServicePage('commercial-page');return false;">Need Commercial Cleaning Instead?</a>
         </div>
       </div>
     </div>
+  </section>
+</div>
+
+<!-- ===================== COMMERCIAL PAGE ===================== -->
+<div class="service-page" id="commercial-page">
+  <div class="section-inner" style="padding-top:0">
+    <a href="#home" class="page-back" onclick="showServicePage('home');return false;">&larr; Back to Residential / Commercial</a>
   </div>
-</section>
 
-<!-- CONTACT -->
-<section class="section" id="contact">
-  <div class="section-inner">
-    <div class="section-header" style="margin-bottom:36px">
-      <div class="section-label">Get In Touch</div>
-      <h2 class="section-title">Contact Visioned Cleaning</h2>
-      <p class="section-sub">Ready to book or have a question? Reach out, we are happy to help.</p>
-    </div>
-    <div class="contact-grid">
-      <div class="contact-info">
-        <div class="contact-item">
-          <div class="contact-icon ci-blue">&#128222;</div>
-          <div>
-            <h4>Phone / Text</h4>
-            <a href="tel:6124441579">(612) 444-1579</a>
-            <p style="font-size:12px;margin-top:3px;color:var(--gray)">Call or text anytime</p>
-          </div>
-        </div>
-        <div class="contact-item">
-          <div class="contact-icon ci-green">&#9993;</div>
-          <div>
-            <h4>Email</h4>
-            <a href="mailto:Admin@visionedcleaning.com">Admin@visionedcleaning.com</a>
-          </div>
-        </div>
-        <div class="contact-item">
-          <div class="contact-icon ci-blue">&#128205;</div>
-          <div>
-            <h4>Service Area</h4>
-            <p>Minneapolis, MN &amp; Surrounding Communities</p>
-            <div class="area-tags">
-              <span class="area-tag">Minneapolis</span>
-              <span class="area-tag">St. Paul</span>
-              <span class="area-tag">Bloomington</span>
-              <span class="area-tag">Edina</span>
-              <span class="area-tag">Eden Prairie</span>
-              <span class="area-tag">Minnetonka</span>
-              <span class="area-tag">Plymouth</span>
-              <span class="area-tag">Maple Grove</span>
-            </div>
-          </div>
-        </div>
-        <div class="contact-item">
-          <div class="contact-icon ci-green">&#128336;</div>
-          <div>
-            <h4>Hours</h4>
-            <p>Monday to Sunday: 8:00 AM to 7:00 PM</p>
-          </div>
-        </div>
+  <section class="section section-alt" id="commercial">
+    <div class="section-inner">
+      <div class="section-header reveal">
+        <div class="section-label">Commercial Services &middot; Twin Cities</div>
+        <h2 class="section-title">A cleaner workplace, without the hassle of managing it.</h2>
+        <p class="section-sub">Visioned Cleaning brings the same reliability our residential clients trust to offices, clinics, retail spaces, gyms, and more across the metro, with flexible scheduling built around your business hours, not ours.</p>
       </div>
-      <div class="form-card">
-        <h3 class="form-title">Send Us a Message</h3>
-        <p class="form-sub">We will get back to you as soon as possible, usually within a few hours.</p>
-        <form action="https://formspree.io/f/xojpobjz" method="POST">
-          <div class="form-row form-row-wrap">
-            <input type="text" name="Name" placeholder="Your Name" required>
-            <input type="tel" name="Phone" placeholder="Phone">
-          </div>
-          <input type="email" name="Email" placeholder="Email" required>
-          <select name="Subject">
-            <option value="">What can we help with?</option>
-            <option>General Question</option>
-            <option>Pricing Inquiry</option>
-            <option>Schedule a Cleaning</option>
-            <option>Recurring Service</option>
-            <option>Other</option>
-          </select>
-          <textarea name="Message" placeholder="Tell us how we can help..." required></textarea>
-          <button type="submit" class="form-submit submit-blue">Send Message</button>
-        </form>
+
+      <div class="hero-btns" style="justify-content:flex-start;margin-bottom:34px">
+        <button class="btn-primary" onclick="openModal('commercialQuoteModal')">Request a Commercial Quote</button>
+        <a class="btn-outline" href="tel:6124441579">Call (612) 444-1579</a>
       </div>
-    </div>
-  </div>
-</section>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-inner">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <div class="footer-logo-text">Visioned <span>Cleaning</span></div>
-        <p class="footer-tagline">Your Vision, Our Cleaning.<br>Professional house cleaning services serving Minneapolis and the Twin Cities metro area.</p>
-        <div class="footer-actions">
-          <a href="tel:6124441579" class="footer-btn fb-phone">&#128222; (612) 444-1579</a>
-          <button class="footer-btn fb-book" onclick="openModal('bookingModal')">Book Now</button>
-        </div>
-      </div>
-      <div class="footer-col">
-        <h4>Services</h4>
-        <ul>
-          <li><a href="#services" onclick="showService('standard')">Standard Cleaning</a></li>
-          <li><a href="#services" onclick="showService('deep')">Deep Cleaning</a></li>
-          <li><a href="#services" onclick="showService('moveinout')">Move In / Move Out</a></li>
-          <li><a href="#services" onclick="showService('recurring')">Recurring Cleaning</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Quick Links</h4>
-        <ul>
-          <li><a href="#home">Home</a></li>
-          <li><a href="#why-us">Why Choose Us</a></li>
-          <li><a href="#contact">Contact Us</a></li>
-        </ul>
-        <h4 style="margin-top:20px">Contact</h4>
-        <ul>
-          <li><a href="tel:6124441579">(612) 444-1579</a></li>
-          <li><a href="mailto:Admin@visionedcleaning.com">Admin@visionedcleaning.com</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p class="footer-copy">&copy; 2025 Visioned Cleaning. All rights reserved. | Minneapolis, MN</p>
-      <p class="footer-copy">Your Vision, Our Cleaning.</p>
-    </div>
-  </div>
-</footer>
-
-<script>
-var services = {
-  standard: {
-    icon: "&#127969;",
-    title: "Standard Cleaning",
-    desc: "Our most popular service, keeping your home consistently clean and fresh. Perfect for weekly or bi-weekly maintenance.",
-    items: ["Sweep, vacuum and mop all floors","Wipe down counters, tables and appliances","Clean sinks, toilet, tub and shower","Clean mirrors and dust woodwork and furniture","Dust blinds and window sills","Empty interior trash cans","Microwave interior and exterior","Wipe exterior of kitchen cabinets","Dust light fixtures within reach","Make beds (if linens are set out)"]
-  },
-  deep: {
-    icon: "&#10024;",
-    title: "Deep Cleaning",
-    desc: "A thorough top-to-bottom clean for first visits, seasonal resets, or homes that have not been professionally cleaned in a while.",
-    items: ["Everything included in standard cleaning","Inside oven, fridge and kitchen cabinets","Scrub grout lines and tile","Wipe baseboards and door frames throughout","Clean inside all cabinet interiors","Detail light fixtures and ceiling fans","Clean behind and under furniture","Window sill deep scrub and tracks","Interior windows and sliding glass doors","Laundry room interior and exterior wipe-down"]
-  },
-  moveinout: {
-    icon: "&#128230;",
-    title: "Move In / Move Out Cleaning",
-    desc: "Leave your old place spotless for inspection or arrive to a fresh, clean start in your new home.",
-    items: ["Bathroom vanity, tub, mirrors and toilet","Shower tracks and tile scrub","Hand-wipe bathroom baseboards","Interior and exterior of all bathroom cabinets","Kitchen counters, sink and stovetop","Interior and exterior of microwave and fridge","Oven including range hood and drip pans","Hand-wipe all kitchen cabinets","Dust blinds and window sills throughout","Mop, vacuum and sweep all rooms","Interior windows and sliding glass doors","Empty all trash and take to exterior bins","Wipe bedroom and living room baseboards"]
-  },
-  recurring: {
-    icon: "&#128260;",
-    title: "Recurring Cleaning",
-    desc: "Set your schedule and we will take care of the rest. Consistent quality every visit, on your terms.",
-    items: ["Weekly, bi-weekly, or monthly options","All standard cleaning services included","Consistent cleaning team each visit","Customized checklist for your home","Priority scheduling and easy rescheduling","Flexible frequency adjustments","Same high-quality standard every time","Build a trusted relationship with your cleaner"]
-  }
-};
-
-function showService(key) {
-  var s = services[key];
-  document.getElementById("svcModalIcon").innerHTML = s.icon;
-  document.getElementById("svcModalTitle").textContent = s.title;
-  document.getElementById("svcModalDesc").textContent = s.desc;
-  document.getElementById("svcModalList").innerHTML = s.items.map(function(i) { return "<li>" + i + "</li>"; }).join("");
-  openModal("svcModal");
-}
-
-function openModal(id) {
-  document.getElementById(id).classList.add("open");
-  document.body.style.overflow = "hidden";
-}
-
-function closeModal(id) {
-  document.getElementById(id).classList.remove("open");
-  document.body.style.overflow = "";
-}
-
-function toggleMenu() {
-  document.getElementById("mobMenu").classList.toggle("open");
-}
-
-function closeMenu() {
-  document.getElementById("mobMenu").classList.remove("open");
-}
-
-document.querySelectorAll(".modal-overlay").forEach(function(el) {
-  el.addEventListener("click", function(e) {
-    if (e.target === this) closeModal(this.id);
-  });
-});
-
-document.addEventListener("keydown", function(e) {
-  if (e.key === "Escape") {
-    document.querySelectorAll(".modal-overlay.open").forEach(function(m) { closeModal(m.id); });
-  }
-});
-
-var dateInput = document.getElementById("bookDateModal");
-if (dateInput) {
-  dateInput.min = new Date().toISOString().split("T")[0];
-}
-
-window.addEventListener("scroll", function() {
-  var nav = document.getElementById("mainNav");
-  if (nav) nav.style.boxShadow = window.scrollY > 10 ? "0 4px 20px rgba(0,0,0,.08)" : "none";
-});
-</script>
-</body>
-</html>
+      <div class="trust-inner" style="margin-bottom:40px">
+        <div class="trust-item"><div class="trust-icon">&#128737;</div> Fully Insured</div>
+        <div class="trust-item"><div
